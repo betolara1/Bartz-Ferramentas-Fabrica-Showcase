@@ -82,7 +82,7 @@ Cada ferramenta abaixo nasceu de um pedido real de um setor da fábrica. A maior
 | [API Pedidos ↔ ERP](https://github.com/betolara1/Bartz-API-Pedidos-ERP-Showcase) | Sincronização dos pedidos do site com o ERP |
 | [Bartz Construção 3D](https://github.com/betolara1/Bartz-Construcao-3D-Showcase) | Planta 2D que vira cômodo 3D no navegador |
 | [Bartz Base Técnica](https://github.com/betolara1/Bartz-Base-Tecnica-Showcase) | Catálogo técnico das peças especiais |
-| [Bartz Analyzer](https://github.com/betolara1/Bartz-Analyzer-) | Validação e correção dos XMLs de pedidos |
+| [Bartz Analyzer](https://github.com/betolara1/Bartz-Analyzer-Showcase) | Validação e correção dos XMLs de pedidos |
 
 ---
 
